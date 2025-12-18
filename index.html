@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ricardo Maldonado | Modales</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Ricardo Maldonado</h1>
+    <p class="subtitle">Ventanas Modales Interactivas</p>
+    <p class="description">
+        Ejemplo de modales con JavaScript, animaciones suaves y estilos modernos.
+    </p>
+
+    <div class="buttons">
+        <button class="btn blue" data-modal="modalForm">Formulario</button>
+        <button class="btn green" data-modal="modalConfirm">Confirmación</button>
+        <button class="btn purple" data-modal="modalInfo">Información</button>
+        <button class="btn orange" data-modal="modalGallery">Galería</button>
+    </div>
+</div>
+
+<!-- Modal Fondo -->
+<div class="overlay" id="overlay"></div>
+
+<!-- Modal Formulario -->
+<div class="modal" id="modalForm">
+    <h2>Formulario</h2>
+    <input type="text" placeholder="Nombre">
+    <input type="email" placeholder="Email">
+    <button class="btn blue close">Enviar</button>
+</div>
+
+<!-- Modal Confirmación -->
+<div class="modal" id="modalConfirm">
+    <h2>Confirmación</h2>
+    <p>¿Desea continuar con la acción?</p>
+    <div class="modal-actions">
+        <button class="btn green close">Aceptar</button>
+        <button class="btn red close">Cancelar</button>
+    </div>
+</div>
+
+<!-- Modal Información -->
+<div class="modal" id="modalInfo">
+    <h2>Información</h2>
+    <p>Este sistema usa ventanas modales creadas solo con HTML, CSS y JavaScript.</p>
+    <button class="btn purple close">Cerrar</button>
+</div>
+
+<!-- Modal Galería -->
+<div class="modal modal-gallery" id="modalGallery">
+    <h2>Galería</h2>
+    <div class="gallery">
+        <img src="https://picsum.photos/100?1">
+        <img src="https://picsum.photos/100?2">
+        <img src="https://picsum.photos/100?3">
+    </div>
+    <button class="btn orange close">Cerrar</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
